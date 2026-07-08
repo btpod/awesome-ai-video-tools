@@ -46,6 +46,7 @@
 - [Pika](https://pika.art) — Creative video generation
 - [HeyGen](https://heygen.com) — AI avatar videos
 - [Synthesia](https://synthesia.io) — Training and explainer videos
+- [Podframes](https://github.com/Jellypod-Inc/podframes) — Open-source local studio and CLI for generating two-host AI podcast videos with mixed TTS voices, lip-synced avatars, captions, and b-roll
 
 ---
 
